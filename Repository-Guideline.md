@@ -3,13 +3,13 @@
 The intention of this guideline is to make a minimal convention for handling git repositories for this city scope organization. Historically, the group's majority of the people have an architecture background which are self taught 'rogue' programmers. Version control has not been our tradition.
 
 ---
-## 0. Familiar yourself with Git
+## 1. Familiar yourself with Git
   1. [git - the simple guide](http://rogerdudler.github.io/git-guide/) as well as the handy [cheat sheet](http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf)
   - [Learn Version Control with Git
 ](https://www.git-tower.com/learn/git/ebook)
   - If you are new to git, commit and push as much as possible.
 
-## 1. Binary data and Large Files
+## 2. Binary data and Large Files
   1. There is little chance that you want to version control binary data, these include compiled code, images, audio and video. Think twice whether you really need to add it, that file will be eternally (unless you delete the repository, or capable of [rewriting history](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History)) saved to the history. You might consider putting them to other cloud data storage services like Dropbox.
   - The same applies to Large data files like database dumps and log files.
   - If you have compiled code, you should ```git tag``` and [mark it as a release](https://help.github.com/articles/creating-releases/). By this you will be able to upload and attach that executable as an archive. Attach other binary data to the release. This is a good way to crystalise the project.
