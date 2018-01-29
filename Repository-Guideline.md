@@ -30,6 +30,8 @@ The intention of this guideline is to make a minimal convention for handling git
 
 
 ## 5. About Open Sourcing
+ more on [About Licences](https://github.com/CityScope/cityscope.github.io/wiki/About-Licences)
+
  1. The Media Lab Internal Policy is by default OK to open source the code without any approval,but there is cases that you would not want to make it open. (NDA contract, sensitive personal data, sponsor agreement... etc) The Media Lab encourages the spirit to have it open, but if you choose to have a private project, currently this organization only holds public repositories. Discuss with the team members how to handle it.
  - If the project requires an even higher level of confidential level than private repositories, you might consider using the [MIT github](https://github.mit.edu/) (Although I seldom see it utilized...).
  - Be aware when you have other peoples code in the project, revisit Guideline 3-1.
