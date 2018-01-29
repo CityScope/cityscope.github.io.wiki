@@ -1,10 +1,6 @@
-guidelines for selecting a open source license
+# guidelines for selecting a open source license
 
-I've cherry picked recipients for this mail, since it looks like cpg mail list may have people from CS initiative.
-
-I'm not a professional.
-
-# This should be further edited: 
+##  should be further edited: 
 
 general guidelines
 1. if you are forking and customizing something that is already licensed, stay to that one.
