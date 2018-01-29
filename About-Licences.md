@@ -5,9 +5,9 @@ descend if the prior guideline doesn't apply.
 ## 1. stay to the existing upstream license.
   If you are forking/customizing something that is already licensed, respect the original developer and stay to that one.
 
-  a. if the library you are using is under GPL, you should generally stick to it. weather static or dynamic linking
-  b. [although there are ways to go around with it](https://www.softwarefreedom.org/resources/2007/gpl-non-gpl-collaboration.html) 
-  c. [LGPL](https://stackoverflow.com/questions/10130143/gpl-lgpl-and-static-linking) means you don't need to if your using the library dynamically
+  1. if the library you are using is under GPL, you should generally stick to it. weather static or dynamic linking
+  2. [although there are ways to go around with it](https://www.softwarefreedom.org/resources/2007/gpl-non-gpl-collaboration.html) 
+  3. [LGPL](https://stackoverflow.com/questions/10130143/gpl-lgpl-and-static-linking) means you don't need to if your using the library dynamically
 
 ## 2. Discuss
   EACH PROJECT/REPOSITORY should be considered separately. 
