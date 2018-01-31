@@ -1,4 +1,4 @@
-[here]( (https://www.r-bloggers.com/data-on-github-the-easy-way-to-make-your-data-available/))# CityScope Repository Guideline
+# CityScope Repository Guideline
 
 The intention of this guideline is to make a minimal convention for handling git repositories for this city scope organization. Historically, the group's majority of the people have an architecture background which are self taught 'rogue' programmers. Version control has not been our tradition.
 
