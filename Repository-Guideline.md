@@ -14,7 +14,7 @@ The intention of this guideline is to make a minimal convention for handling git
   - The same applies to Large data files like database dumps and log files.
   - If you have compiled code, you should ```git tag``` and [mark it as a release](https://help.github.com/articles/creating-releases/). By this you will be able to upload and attach that executable as an archive. Attach other binary data to the release. This is a good way to crystalise the project.
   - One exception may be Grasshopper gh definition files, but again be considerate and make it light as possible.
-  - The above points should stop you from adding most binary data, but if still need to add for some reason, ensure that its compressed to a moderate size.
+  - The above points should stop you from adding most binary data, but if still need to add for some reason, ensure that its compressed to a moderate size. See [here] (https://www.r-bloggers.com/data-on-github-the-easy-way-to-make-your-data-available/) for more details about storing data on gitub
 
 
 ## 3. External Libraries
