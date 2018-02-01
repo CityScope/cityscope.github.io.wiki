@@ -9,3 +9,5 @@ This organization consists two types of repositories.
 2. Cities
 
     Cities have their own repositories that includes links (more exactly submodules) of the above tools and other things. These repos start with ```CSL_```.
+
+<div style="text-align:center"><img src ="https://github.com/CityScope/cityscope.github.io/wiki/documentation/Github_CS_Organization_diagram.png" width="1000"/></div>
