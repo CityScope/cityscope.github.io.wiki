@@ -5,7 +5,8 @@ The intention of this guideline is to make a minimal convention for handling git
 [GitHub Hello World](https://guides.github.com/activities/hello-world/)
 
 ---
-## 1. Familiar yourself with Git
+## 1. Familiar yourself with Git and GitHub
+  - [GitHub Guides](https://guides.github.com/)
   - [git - the simple guide](http://rogerdudler.github.io/git-guide/) as well as the handy [cheat sheet](http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf)
   - [Learn Version Control with Git
 ](https://www.git-tower.com/learn/git/ebook)
