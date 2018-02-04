@@ -1,1 +1,0 @@
-[Different Software Architecture Approaches](https://techbeacon.com/top-5-software-architecture-patterns-how-make-right-choice)
