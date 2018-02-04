@@ -2,8 +2,6 @@
 
 The intention of this guideline is to make a minimal convention for handling git repositories for this city scope organization. Historically, the group's majority of the people have an architecture background which are self taught 'rogue' programmers. Version control has not been our tradition.
 
-[GitHub Hello World](https://guides.github.com/activities/hello-world/)
-
 ---
 ## 1. Familiar yourself with Git and GitHub
   - [GitHub Guides](https://guides.github.com/)
