@@ -23,7 +23,6 @@ The intention of this guideline is to make a minimal convention for handling git
   - One exception may be Grasshopper gh definition files, but again be considerate and make it light as possible.
   - The above points should stop you from adding most binary data, but if still need to add for some reason, ensure that its compressed to a moderate size. See [here](https://www.r-bloggers.com/data-on-github-the-easy-way-to-make-your-data-available/) for more details about storing data on gitub
 
-
 ## 4. External Libraries
   - **Avoid putting External Libraries into the repository**, no need to version control. It might be seen as stealing code, and/or may be considered as an act of obscuring the amount of contribution.   
     - Confirm that the code is okay to disclose if you plan to go open source.
@@ -35,15 +34,7 @@ The intention of this guideline is to make a minimal convention for handling git
  - It is likely that one program or script will be modified to fit to different projects / situations. Effectively use **[branching](https://en.wikipedia.org/wiki/Branching_%28version_control%29)**. Leave the ```master``` branch as generic as possible, and let the branch develop project specific modifications. If there is a feature to update the ```master``` branch, its time to have a meeting with the team.
  - If you want to experiment and other people is working on the ```master``` branch, create your own development branch and use it as a sandbox.
 
-
-## 6. About Open Sourcing
- more on [About Licences](https://github.com/CityScope/cityscope.github.io/wiki/About-Licences)
-
- 1. The Media Lab Internal Policy is by default OK to open source the code without any approval,but there is cases that you would not want to make it open. (NDA contract, sensitive personal data, sponsor agreement... etc) The Media Lab encourages the spirit to have it open, but if you choose to have a private project, currently this organization only holds public repositories. Discuss with the team members how to handle it.
- - If the project requires an even higher level of confidential level than private repositories, you might consider using the [MIT github](https://github.mit.edu/) (Although I seldom see it utilized...).
- - Be aware when you have other peoples code in the project, revisit Guideline 3-1.
-
-## 7. Other Tricks
+## 6. Other Tricks
   1. `git clone --recursive git@github.com:ChangingPlaces/repository_name` will clone the repository and any related sub module.
   - `git clone --depth=1 git@github.com:ChangingPlaces/repository_name` will take only the latest history of the repository. Maybe better when cloning to a demo table.
   - Consider using ```git rebase``` if you just want to overwrite the repository, it will leave a cleaner history. +It's often better when your the only one coding. but **"do not rebase commits that exist outside your repository."**
