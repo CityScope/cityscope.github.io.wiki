@@ -26,7 +26,7 @@ currently this functionality is provided using one of below:
 2. Simulation / Visualization
 this differs largely on what to simulate, or the research question on focus.
 In fact, some CityScope table has multiple simulations and visualizations living together.
-  - [Gama](http://gama-platform.org/) for agent base simulation
+  - [Gama](http://gama-platform.org/) for agent based simulation
   - General Simulation and visualization 
     - Rhinoceros 3D / Grasshopper
     - Unity game engine
