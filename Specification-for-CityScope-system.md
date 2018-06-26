@@ -4,7 +4,7 @@ the specification is very flexible. At this point the main components of a citys
 ## Hardware
 1. PC (preferably windows, since some software is win only)
 
-2. [Table](https://github.com/CityScope/CS_Hardware/)
+2. [Table](https://github.com/CityScope/cityscope.github.io/tree/master/CS_Hardware)
 
     Not every deployment uses this table configuration, often times its just a table with the most important transparent top and grid, this is often made from acrylic and laser cut.
 
