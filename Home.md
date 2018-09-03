@@ -2,6 +2,9 @@ Welcome to the [cityscope.github.io](https://cityscope.github.io) wiki!
 
 This organization consists two types of repositories.
 
+We are generally open to different methodologies and suggestions from the City Science Network, we should think together how we work together!! 😃 
+
+
 1. Tools
 
     Repositories having the prefix of ```CS_``` are the bare tools that commonly used across city projects.
